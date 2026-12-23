@@ -26,7 +26,7 @@ git status --short
 
 GitHub language inventory includes Jupyter Notebook, Python. No complete version lock was identified. Do not commit recovered settings or data. Use a separate encrypted store for irreplaceable inputs. No external backup ID or validated restore was established.
 
-The dashboard reads three CSVs under outputs but the snapshot stores them at the root. Stage copies in a fresh directory. Preserve the original source batches, geographic normalization rules and executed notebooks separately. Dashboard dependencies follow README.md. Notebook imports also include NumPy, Seaborn, scikit-learn, RapidFuzz, Matplotlib and ReportLab. Their versions and the raw input release are unverified.
+The dashboard reads three CSVs under outputs but the snapshot stores them at the root. Stage copies in a fresh directory. Preserve the original source batches, geographic normalization rules and executed notebooks separately. The dashboard imports ReportLab to produce PDFs. Install it even if the analysis notebooks are not needed. Notebook imports also include NumPy, Seaborn, scikit-learn, RapidFuzz, Matplotlib and ReportLab. Their versions and the raw input release are unverified.
 
 ## Rebuild the environment
 
@@ -35,7 +35,7 @@ Work in a new checkout. Review package scripts before installation. Use the same
 ```powershell
 py -3.11 -m venv .recovery-venv
 . .\.recovery-venv\Scripts\Activate.ps1
-python -m pip install streamlit plotly pandas requests
+python -m pip install streamlit plotly pandas requests reportlab
 ```
 
 ## Checks and startup
